@@ -1,0 +1,26 @@
+{
+  "AuffuehrungenDialog.tsx": {
+    "titel": "z. B. Der zerbrochene Krug",
+    "beginn": "Wann beginnt die Aufführung?",
+    "anzahl_plaetze": "z. B. 120"
+  },
+  "ReservierungenDialog.tsx": {
+    "auffuehrung": "Welche Aufführung?",
+    "besucher_vorname": "z. B. Anna",
+    "besucher_nachname": "z. B. Müller",
+    "email": "z. B. anna@beispiel.de",
+    "reservierungscode": "z. B. RES-2026-001",
+    "anzahl_erwachsene": "z. B. 2",
+    "anzahl_ermaessigt": "z. B. 1",
+    "gesamtpreis": "z. B. 37",
+    "freunde": "Namen der Freunde",
+    "bezahlt_am": "Wann wurde bezahlt?"
+  },
+  "ReserviertePlaetzeDialog.tsx": {
+    "reservierung": "Welche Reservierung?",
+    "auffuehrung": "Welche Aufführung?",
+    "reihe": "z. B. 5",
+    "platznummer": "z. B. 12",
+    "preis": "z. B. 14"
+  }
+}

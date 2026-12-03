@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "reservieren",
+      "component": "designed/Reservieren",
+      "title": "Reservieren",
+      "endpoints": [
+        {
+          "entity": "auffuehrungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "beginn",
+            "anzahl_plaetze",
+            "status"
+          ],
+          "scope": "r.v_status == 'verkauf_offen'",
+          "scope_description": "Status ist „Verkauf offen“"
+        },
+        {
+          "entity": "reservierte_plaetze",
+          "op": "list",
+          "fields": [
+            "auffuehrung",
+            "reihe",
+            "platznummer",
+            "status"
+          ],
+          "purpose": "availability",
+          "availability_fields": [
+            "auffuehrung",
+            "reihe",
+            "platznummer",
+            "status"
+          ],
+          "scope": "r.v_status == 'aktiv'",
+          "scope_description": "Status ist „Aktiv“",
+          "max_records": 500
+        },
+        {
+          "entity": "reservierungen",
+          "op": "create",
+          "fields": [
+            "auffuehrung",
+            "besucher_vorname",
+            "besucher_nachname",
+            "email",
+            "telefon",
+            "anzahl_erwachsene",
+            "anzahl_ermaessigt",
+            "freunde",
+            "reservierungscode"
+          ],
+          "preset_fields": {
+            "status": "reserviert"
+          },
+          "main": true
+        },
+        {
+          "entity": "reservierte_plaetze",
+          "op": "create",
+          "fields": [
+            "reservierung",
+            "auffuehrung",
+            "reihe",
+            "platznummer",
+            "preisart"
+          ],
+          "preset_fields": {
+            "status": "aktiv"
+          }
+        }
+      ]
+    }
+  ]
+}

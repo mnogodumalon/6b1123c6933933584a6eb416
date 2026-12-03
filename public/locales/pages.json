@@ -1,0 +1,35 @@
+{
+  "pages": {
+    "en": {
+      "Abendkasse": "Box office",
+      "Alle Abende": "All evenings",
+      "Alle Aufführungen sind vorbei.": "All shows are over.",
+      "Alle {0} anzeigen": "Show all {0}",
+      "Alles bezahlt — nächster Abend: {0}": "All paid — next evening: {0}",
+      "Als bezahlt abhaken": "Mark as paid",
+      "Ausverkauft": "Sold out",
+      "Bezahlt": "Paid",
+      "Code oder Name suchen …": "Search code or name …",
+      "Erste Aufführung anlegen": "Create first show",
+      "Für {0} ist alles bezahlt — noch {1} frei.": "Everything paid for {0} — {1} still available.",
+      "Keine Reservierung zu dieser Suche gefunden.": "No reservations found for this search.",
+      "Keine offenen Reservierungen.": "No open reservations.",
+      "Lege die erste Aufführung an, dann können Besucher Plätze reservieren.": "Create the first show so visitors can reserve seats.",
+      "Noch keine Aufführung — lege den ersten Abend an, damit Besucher reservieren können.": "No shows yet — create the first evening so visitors can reserve.",
+      "Noch keine Reservierungen.": "No reservations yet.",
+      "Noch nicht bezahlt — heutiger Abend": "Not yet paid — tonight",
+      "Ohne Namen": "Unnamed",
+      "Reservierung erfassen": "Add reservation",
+      "Reservierung suchen": "Search reservation",
+      "Reservierungen nach Status": "Reservations by status",
+      "Stornieren": "Cancel",
+      "Verfallen setzen": "Mark as expired",
+      "Weniger anzeigen": "Show less",
+      "von {0} Plätzen frei": "of {0} seats available",
+      "{0} haben noch nicht bezahlt — {1} offen.": "{0} haven't paid yet — {1} outstanding.",
+      "{0} nicht bezahlt — weniger als 15 Minuten vor Beginn, die Plätze verfallen und werden wieder frei.": "{0} unpaid — less than 15 minutes before start, seats expire and become available again.",
+      "✓ Bezahlt": "✓ Paid"
+    }
+  },
+  "v": 1
+}

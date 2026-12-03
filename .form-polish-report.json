@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "Aufführungen": {
+      "placeholders_set": 3,
+      "defaults_keys": [
+        "beginn",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es nur Stammdaten einer Aufführung ohne Zahlenkette oder Datumspaar gibt."
+    },
+    "Reservierungen": {
+      "placeholders_set": 10,
+      "defaults_keys": [
+        "anzahl_erwachsene",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Gesamtpreis ergibt sich aus Erwachsenen à 14 Euro plus ermäßigten à 9 Euro; die Preise stehen nur im Label, daher als feste Zahlen."
+    },
+    "Reservierte Plätze": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Der Preis hängt von der Preisart ab, was eine Fallunterscheidung erfordert und in der Formelgrammatik nicht möglich ist, daher keine Formel."
+    }
+  }
+}
